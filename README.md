@@ -2,7 +2,7 @@
 
 Fast, private, in-browser developer tools. Everything runs client-side — your data never leaves the browser. No ads, no sign-up, no server.
 
-**[Live App](https://akshay1299.github.io/bytesmith/)** · [GitHub](https://github.com/Akshay1299/bytesmith)
+**[Live App](https://ashwin-5100.github.io/bytesmith/)** · [GitHub](https://github.com/Ashwin-5100)
 
 ---
 
